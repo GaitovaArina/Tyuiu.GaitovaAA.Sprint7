@@ -29,7 +29,7 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5
             buttonExecuteSearch_GAA.Click += Search_Click_GAA;
             buttonResetFilter_GAA.Click += Reset_Click_GAA;
 
- 
+
             if (comboBoxSortColumn_GAA.Items.Count > 0)
             {
                 comboBoxSortColumn_GAA.SelectedIndex = 0;
@@ -37,7 +37,7 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5
             buttonSortAsc_GAA.Click += (s, e) => ExecuteSort_GAA(true);
             buttonSortDesc_GAA.Click += (s, e) => ExecuteSort_GAA(false);
 
- 
+
             dataGridViewWholesale_GAA.CellValueChanged += (s, e) => UpdateAnalytics_GAA();
             pictureBoxStockChart_GAA.Paint += DrawHistogram_Paint_GAA;
 
@@ -148,7 +148,7 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5
 
         private void ExecuteSort_GAA(bool ascending)
         {
-            int columnIndex = 2; 
+            int columnIndex = 2;
 
             switch (comboBoxSortColumn_GAA.SelectedIndex)
             {
@@ -165,8 +165,8 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5
         private void UpdateAnalytics_GAA()
         {
             string[,] currentData = ReadGridToMatrix_GAA();
-            double[] qtyStats = ds_GAA.GetColumnStatistics(currentData, 2); 
-            double[] priceStats = ds_GAA.GetColumnStatistics(currentData, 3); 
+            double[] qtyStats = ds_GAA.GetColumnStatistics(currentData, 2);
+            double[] priceStats = ds_GAA.GetColumnStatistics(currentData, 3);
 
             textBoxOutputStats_GAA.Text =
                 $"Позиций в таблице: {qtyStats[0]}\r\n" +
@@ -230,6 +230,11 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5
             {
                 formGuide.ShowDialog(this);
             }
+        }
+
+        private void buttonSortAsc_GAA_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

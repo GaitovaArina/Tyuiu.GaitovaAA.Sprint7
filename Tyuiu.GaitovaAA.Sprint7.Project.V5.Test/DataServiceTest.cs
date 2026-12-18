@@ -1,4 +1,5 @@
-﻿using System.IO;
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using System.IO;
 using Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib;
 
 namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Test
@@ -69,11 +70,9 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Test
                 { "102", "Мука", "30", "45.0", "Сорт 1", "Петров", "2026-12-25", "200" }
             };
 
-            // Сортируем по возрастанию цены (индекс столбца 3)
             string[,] sortedAsc = ds.SortData(testData, 3, true);
             Assert.AreEqual("Мука", sortedAsc[0, 1]);
 
-            // Сортируем по убыванию остатка (индекс столбца 2)
             string[,] sortedDesc = ds.SortData(testData, 2, false);
             Assert.AreEqual("Сахар", sortedDesc[0, 1]);
         }

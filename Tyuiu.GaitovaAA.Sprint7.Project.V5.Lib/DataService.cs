@@ -32,7 +32,6 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib
             return matrix;
         }
 
-        // Сохранение двумерного массива в CSV
         public void SaveToCsv(string path, string[,] data)
         {
             int rows = data.GetLength(0);
@@ -51,7 +50,6 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib
             File.WriteAllLines(path, lines, Encoding.UTF8);
         }
 
-        // Статистика по числовому столбцу (2 - Количество на складе, 3 - Стоимость)
         public double[] GetColumnStatistics(string[,] data, int columnIndex)
         {
             List<double> values = new List<double>();
@@ -59,7 +57,7 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib
 
             for (int i = 0; i < rows; i++)
             {
-                if (double.TryParse(data[i, columnIndex], out double val))
+                if (double.TryParse(data[i, columnIndex]?.Replace('.', ','), out double val))
                 {
                     values.Add(val);
                 }
@@ -73,11 +71,9 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib
             double min = Math.Round(values.Min(), 2);
             double max = Math.Round(values.Max(), 2);
 
-            // Возвращает: [Количество, Сумма, Среднее, Мин, Макс]
             return new double[] { count, sum, avg, min, max };
         }
 
-        // Поиск по ключевому слову во всех столбцах
         public string[,] SearchData(string[,] data, string keyword)
         {
             if (string.IsNullOrWhiteSpace(keyword)) return data;
@@ -113,7 +109,6 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib
             return result;
         }
 
-        // Сортировка двумерного массива по указанному столбцу
         public string[,] SortData(string[,] data, int columnIndex, bool ascending)
         {
             int rows = data.GetLength(0);
@@ -128,7 +123,6 @@ namespace Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib
                 rowList.Add(row);
             }
 
-            // Проверяем, является ли столбец числовым
             bool isNumeric = rowList.All(r => double.TryParse(r[columnIndex], out _));
 
             if (isNumeric)

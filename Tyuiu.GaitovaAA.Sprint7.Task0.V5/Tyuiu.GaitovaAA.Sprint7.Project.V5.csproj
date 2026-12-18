@@ -5,12 +5,18 @@
     <TargetFramework>net8.0-windows</TargetFramework>
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
+	  <EnableDefaultCompileItems>true</EnableDefaultCompileItems>
+	  <StartupObject>Tyuiu.GaitovaAA.Sprint7.Project.V5.Program</StartupObject>
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageReference Include="MSTest.TestAdapter" Version="4.5.3" />
     <PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib\Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib.csproj" />
   </ItemGroup>
 
   <ItemGroup>

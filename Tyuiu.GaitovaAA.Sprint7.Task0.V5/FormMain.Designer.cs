@@ -32,10 +32,10 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
             menuStripMain_GAA = new MenuStrip();
             toolStripMenuItemFile_GAA = new ToolStripMenuItem();
-            toolStripMenuItemHelp_GAA = new ToolStripMenuItem();
             toolStripMenuItemOpen_GAA = new ToolStripMenuItem();
             toolStripMenuItemSave_GAA = new ToolStripMenuItem();
             toolStripMenuItemExit_GAA = new ToolStripMenuItem();
+            toolStripMenuItemHelp_GAA = new ToolStripMenuItem();
             toolStripMenuItemGuide_GAA = new ToolStripMenuItem();
             toolStripMenuItemAbout_GAA = new ToolStripMenuItem();
             toolStripActions_GAA = new ToolStrip();
@@ -46,15 +46,6 @@
             toolStripButtonAbout_GAA = new ToolStripButton();
             toolStripButtonGuide_GAA = new ToolStripButton();
             splitContainerWorkspace_GAA = new SplitContainer();
-            panelSearchFilter_GAA = new Panel();
-            labelSearchPrompt_GAA = new Label();
-            textBoxSearchQuery_GAA = new TextBox();
-            buttonExecuteSearch_GAA = new Button();
-            buttonResetFilter_GAA = new Button();
-            labelSortPrompt_GAA = new Label();
-            comboBoxSortColumn_GAA = new ComboBox();
-            buttonSortAsc_GAA = new Button();
-            buttonSortDesc_GAA = new Button();
             dataGridViewWholesale_GAA = new DataGridView();
             colProductCode_GAA = new DataGridViewTextBoxColumn();
             colProductName_GAA = new DataGridViewTextBoxColumn();
@@ -64,10 +55,19 @@
             colSupplierInfo_GAA = new DataGridViewTextBoxColumn();
             colDeliveryDate_GAA = new DataGridViewTextBoxColumn();
             colDeliveryAmount_GAA = new DataGridViewTextBoxColumn();
-            groupBoxStatistics_GAA = new GroupBox();
-            textBoxOutputStats_GAA = new TextBox();
+            panelSearchFilter_GAA = new Panel();
+            buttonSortDesc_GAA = new Button();
+            buttonSortAsc_GAA = new Button();
+            comboBoxSortColumn_GAA = new ComboBox();
+            labelSortPrompt_GAA = new Label();
+            buttonResetFilter_GAA = new Button();
+            buttonExecuteSearch_GAA = new Button();
+            textBoxSearchQuery_GAA = new TextBox();
+            labelSearchPrompt_GAA = new Label();
             groupBoxChart_GAA = new GroupBox();
             pictureBoxStockChart_GAA = new PictureBox();
+            groupBoxStatistics_GAA = new GroupBox();
+            textBoxOutputStats_GAA = new TextBox();
             toolTipHelper_GAA = new ToolTip(components);
             menuStripMain_GAA.SuspendLayout();
             toolStripActions_GAA.SuspendLayout();
@@ -75,11 +75,11 @@
             splitContainerWorkspace_GAA.Panel1.SuspendLayout();
             splitContainerWorkspace_GAA.Panel2.SuspendLayout();
             splitContainerWorkspace_GAA.SuspendLayout();
-            panelSearchFilter_GAA.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewWholesale_GAA).BeginInit();
-            groupBoxStatistics_GAA.SuspendLayout();
+            panelSearchFilter_GAA.SuspendLayout();
             groupBoxChart_GAA.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBoxStockChart_GAA).BeginInit();
+            groupBoxStatistics_GAA.SuspendLayout();
             SuspendLayout();
             // 
             // menuStripMain_GAA
@@ -99,30 +99,30 @@
             toolStripMenuItemFile_GAA.Size = new Size(59, 24);
             toolStripMenuItemFile_GAA.Text = "Файл";
             // 
+            // toolStripMenuItemOpen_GAA
+            // 
+            toolStripMenuItemOpen_GAA.Name = "toolStripMenuItemOpen_GAA";
+            toolStripMenuItemOpen_GAA.Size = new Size(196, 26);
+            toolStripMenuItemOpen_GAA.Text = "Открыть CSV";
+            // 
+            // toolStripMenuItemSave_GAA
+            // 
+            toolStripMenuItemSave_GAA.Name = "toolStripMenuItemSave_GAA";
+            toolStripMenuItemSave_GAA.Size = new Size(196, 26);
+            toolStripMenuItemSave_GAA.Text = "Сохранить CSV";
+            // 
+            // toolStripMenuItemExit_GAA
+            // 
+            toolStripMenuItemExit_GAA.Name = "toolStripMenuItemExit_GAA";
+            toolStripMenuItemExit_GAA.Size = new Size(196, 26);
+            toolStripMenuItemExit_GAA.Text = "Выход";
+            // 
             // toolStripMenuItemHelp_GAA
             // 
             toolStripMenuItemHelp_GAA.DropDownItems.AddRange(new ToolStripItem[] { toolStripMenuItemGuide_GAA, toolStripMenuItemAbout_GAA });
             toolStripMenuItemHelp_GAA.Name = "toolStripMenuItemHelp_GAA";
             toolStripMenuItemHelp_GAA.Size = new Size(81, 24);
             toolStripMenuItemHelp_GAA.Text = "Справка";
-            // 
-            // toolStripMenuItemOpen_GAA
-            // 
-            toolStripMenuItemOpen_GAA.Name = "toolStripMenuItemOpen_GAA";
-            toolStripMenuItemOpen_GAA.Size = new Size(224, 26);
-            toolStripMenuItemOpen_GAA.Text = "Открыть CSV";
-            // 
-            // toolStripMenuItemSave_GAA
-            // 
-            toolStripMenuItemSave_GAA.Name = "toolStripMenuItemSave_GAA";
-            toolStripMenuItemSave_GAA.Size = new Size(224, 26);
-            toolStripMenuItemSave_GAA.Text = "Сохранить CSV";
-            // 
-            // toolStripMenuItemExit_GAA
-            // 
-            toolStripMenuItemExit_GAA.Name = "toolStripMenuItemExit_GAA";
-            toolStripMenuItemExit_GAA.Size = new Size(224, 26);
-            toolStripMenuItemExit_GAA.Text = "Выход";
             // 
             // toolStripMenuItemGuide_GAA
             // 
@@ -149,7 +149,7 @@
             // toolStripButtonOpenFile_GAA
             // 
             toolStripButtonOpenFile_GAA.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButtonOpenFile_GAA.Image = Project.V5.Properties.Resources.папка;
+            toolStripButtonOpenFile_GAA.Image = Properties.Resources.папка;
             toolStripButtonOpenFile_GAA.ImageTransparentColor = Color.Magenta;
             toolStripButtonOpenFile_GAA.Name = "toolStripButtonOpenFile_GAA";
             toolStripButtonOpenFile_GAA.Size = new Size(29, 24);
@@ -159,7 +159,7 @@
             // toolStripButtonSaveFile_GAA
             // 
             toolStripButtonSaveFile_GAA.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButtonSaveFile_GAA.Image = Project.V5.Properties.Resources.сохранить;
+            toolStripButtonSaveFile_GAA.Image = Properties.Resources.сохранить;
             toolStripButtonSaveFile_GAA.ImageTransparentColor = Color.Magenta;
             toolStripButtonSaveFile_GAA.Name = "toolStripButtonSaveFile_GAA";
             toolStripButtonSaveFile_GAA.Size = new Size(29, 24);
@@ -169,7 +169,7 @@
             // toolStripButtonAddRow_GAA
             // 
             toolStripButtonAddRow_GAA.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButtonAddRow_GAA.Image = Project.V5.Properties.Resources.добавить_товар;
+            toolStripButtonAddRow_GAA.Image = Properties.Resources.добавить_товар;
             toolStripButtonAddRow_GAA.ImageTransparentColor = Color.Magenta;
             toolStripButtonAddRow_GAA.Name = "toolStripButtonAddRow_GAA";
             toolStripButtonAddRow_GAA.Size = new Size(29, 24);
@@ -179,7 +179,7 @@
             // toolStripButtonDeleteRow_GAA
             // 
             toolStripButtonDeleteRow_GAA.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButtonDeleteRow_GAA.Image = Project.V5.Properties.Resources.удалить;
+            toolStripButtonDeleteRow_GAA.Image = Properties.Resources.удалить;
             toolStripButtonDeleteRow_GAA.ImageTransparentColor = Color.Magenta;
             toolStripButtonDeleteRow_GAA.Name = "toolStripButtonDeleteRow_GAA";
             toolStripButtonDeleteRow_GAA.Size = new Size(29, 24);
@@ -189,7 +189,7 @@
             // toolStripButtonAbout_GAA
             // 
             toolStripButtonAbout_GAA.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButtonAbout_GAA.Image = Project.V5.Properties.Resources.инфо;
+            toolStripButtonAbout_GAA.Image = Properties.Resources.инфо;
             toolStripButtonAbout_GAA.ImageTransparentColor = Color.Magenta;
             toolStripButtonAbout_GAA.Name = "toolStripButtonAbout_GAA";
             toolStripButtonAbout_GAA.Size = new Size(29, 24);
@@ -199,7 +199,7 @@
             // toolStripButtonGuide_GAA
             // 
             toolStripButtonGuide_GAA.DisplayStyle = ToolStripItemDisplayStyle.Image;
-            toolStripButtonGuide_GAA.Image = Project.V5.Properties.Resources.инструкция;
+            toolStripButtonGuide_GAA.Image = Properties.Resources.инструкция;
             toolStripButtonGuide_GAA.ImageTransparentColor = Color.Magenta;
             toolStripButtonGuide_GAA.Name = "toolStripButtonGuide_GAA";
             toolStripButtonGuide_GAA.Size = new Size(29, 24);
@@ -224,105 +224,6 @@
             splitContainerWorkspace_GAA.Size = new Size(1182, 548);
             splitContainerWorkspace_GAA.SplitterDistance = 800;
             splitContainerWorkspace_GAA.TabIndex = 2;
-            // 
-            // panelSearchFilter_GAA
-            // 
-            panelSearchFilter_GAA.Controls.Add(buttonSortDesc_GAA);
-            panelSearchFilter_GAA.Controls.Add(buttonSortAsc_GAA);
-            panelSearchFilter_GAA.Controls.Add(comboBoxSortColumn_GAA);
-            panelSearchFilter_GAA.Controls.Add(labelSortPrompt_GAA);
-            panelSearchFilter_GAA.Controls.Add(buttonResetFilter_GAA);
-            panelSearchFilter_GAA.Controls.Add(buttonExecuteSearch_GAA);
-            panelSearchFilter_GAA.Controls.Add(textBoxSearchQuery_GAA);
-            panelSearchFilter_GAA.Controls.Add(labelSearchPrompt_GAA);
-            panelSearchFilter_GAA.Dock = DockStyle.Top;
-            panelSearchFilter_GAA.Location = new Point(0, 0);
-            panelSearchFilter_GAA.Name = "panelSearchFilter_GAA";
-            panelSearchFilter_GAA.Size = new Size(800, 45);
-            panelSearchFilter_GAA.TabIndex = 0;
-            // 
-            // labelSearchPrompt_GAA
-            // 
-            labelSearchPrompt_GAA.AutoSize = true;
-            labelSearchPrompt_GAA.Location = new Point(3, 12);
-            labelSearchPrompt_GAA.Name = "labelSearchPrompt_GAA";
-            labelSearchPrompt_GAA.Size = new Size(55, 20);
-            labelSearchPrompt_GAA.TabIndex = 0;
-            labelSearchPrompt_GAA.Text = "Поиск:";
-            // 
-            // textBoxSearchQuery_GAA
-            // 
-            textBoxSearchQuery_GAA.Location = new Point(64, 12);
-            textBoxSearchQuery_GAA.Name = "textBoxSearchQuery_GAA";
-            textBoxSearchQuery_GAA.Size = new Size(109, 27);
-            textBoxSearchQuery_GAA.TabIndex = 1;
-            // 
-            // buttonExecuteSearch_GAA
-            // 
-            buttonExecuteSearch_GAA.BackColor = Color.FromArgb(214, 230, 242);
-            buttonExecuteSearch_GAA.FlatStyle = FlatStyle.Flat;
-            buttonExecuteSearch_GAA.Location = new Point(179, 4);
-            buttonExecuteSearch_GAA.Name = "buttonExecuteSearch_GAA";
-            buttonExecuteSearch_GAA.Size = new Size(63, 39);
-            buttonExecuteSearch_GAA.TabIndex = 2;
-            buttonExecuteSearch_GAA.Text = "Найти";
-            toolTipHelper_GAA.SetToolTip(buttonExecuteSearch_GAA, "Найти товары по введённому ключевому слову во всех столбцах таблицы");
-            buttonExecuteSearch_GAA.UseVisualStyleBackColor = false;
-            // 
-            // buttonResetFilter_GAA
-            // 
-            buttonResetFilter_GAA.BackColor = Color.FromArgb(234, 236, 239);
-            buttonResetFilter_GAA.FlatStyle = FlatStyle.Flat;
-            buttonResetFilter_GAA.Location = new Point(248, 4);
-            buttonResetFilter_GAA.Name = "buttonResetFilter_GAA";
-            buttonResetFilter_GAA.Size = new Size(65, 39);
-            buttonResetFilter_GAA.TabIndex = 3;
-            buttonResetFilter_GAA.Text = "Сброс";
-            toolTipHelper_GAA.SetToolTip(buttonResetFilter_GAA, "Очистить строку поиска и вернуть полный список товаров");
-            buttonResetFilter_GAA.UseVisualStyleBackColor = false;
-            // 
-            // labelSortPrompt_GAA
-            // 
-            labelSortPrompt_GAA.AutoSize = true;
-            labelSortPrompt_GAA.Location = new Point(319, 12);
-            labelSortPrompt_GAA.Name = "labelSortPrompt_GAA";
-            labelSortPrompt_GAA.Size = new Size(95, 20);
-            labelSortPrompt_GAA.TabIndex = 4;
-            labelSortPrompt_GAA.Text = "Сортировка:";
-            // 
-            // comboBoxSortColumn_GAA
-            // 
-            comboBoxSortColumn_GAA.DropDownStyle = ComboBoxStyle.DropDownList;
-            comboBoxSortColumn_GAA.FormattingEnabled = true;
-            comboBoxSortColumn_GAA.Items.AddRange(new object[] { "Остаток на складе", "Цена за единицу", "Название товара" });
-            comboBoxSortColumn_GAA.Location = new Point(420, 10);
-            comboBoxSortColumn_GAA.Name = "comboBoxSortColumn_GAA";
-            comboBoxSortColumn_GAA.Size = new Size(111, 28);
-            comboBoxSortColumn_GAA.TabIndex = 5;
-            // 
-            // buttonSortAsc_GAA
-            // 
-            buttonSortAsc_GAA.BackColor = Color.FromArgb(222, 237, 230);
-            buttonSortAsc_GAA.FlatStyle = FlatStyle.Flat;
-            buttonSortAsc_GAA.Location = new Point(537, 3);
-            buttonSortAsc_GAA.Name = "buttonSortAsc_GAA";
-            buttonSortAsc_GAA.Size = new Size(96, 39);
-            buttonSortAsc_GAA.TabIndex = 6;
-            buttonSortAsc_GAA.Text = "▲ По возр.";
-            toolTipHelper_GAA.SetToolTip(buttonSortAsc_GAA, "Отсортировать таблицу по выбранному критерию от меньшего к большему (А–Я)");
-            buttonSortAsc_GAA.UseVisualStyleBackColor = false;
-            // 
-            // buttonSortDesc_GAA
-            // 
-            buttonSortDesc_GAA.BackColor = Color.FromArgb(222, 237, 230);
-            buttonSortDesc_GAA.FlatStyle = FlatStyle.Flat;
-            buttonSortDesc_GAA.Location = new Point(639, 4);
-            buttonSortDesc_GAA.Name = "buttonSortDesc_GAA";
-            buttonSortDesc_GAA.Size = new Size(107, 38);
-            buttonSortDesc_GAA.TabIndex = 7;
-            buttonSortDesc_GAA.Text = "▼ По убыв.";
-            toolTipHelper_GAA.SetToolTip(buttonSortDesc_GAA, "• Отсортировать таблицу по выбранному критерию от большего к меньшему (Я–А)\n");
-            buttonSortDesc_GAA.UseVisualStyleBackColor = false;
             // 
             // dataGridViewWholesale_GAA
             // 
@@ -384,26 +285,105 @@
             colDeliveryAmount_GAA.MinimumWidth = 6;
             colDeliveryAmount_GAA.Name = "colDeliveryAmount_GAA";
             // 
-            // groupBoxStatistics_GAA
+            // panelSearchFilter_GAA
             // 
-            groupBoxStatistics_GAA.Controls.Add(textBoxOutputStats_GAA);
-            groupBoxStatistics_GAA.Dock = DockStyle.Top;
-            groupBoxStatistics_GAA.Location = new Point(0, 0);
-            groupBoxStatistics_GAA.Name = "groupBoxStatistics_GAA";
-            groupBoxStatistics_GAA.Size = new Size(378, 150);
-            groupBoxStatistics_GAA.TabIndex = 0;
-            groupBoxStatistics_GAA.TabStop = false;
-            groupBoxStatistics_GAA.Text = "Статистика по складу";
+            panelSearchFilter_GAA.Controls.Add(buttonSortDesc_GAA);
+            panelSearchFilter_GAA.Controls.Add(buttonSortAsc_GAA);
+            panelSearchFilter_GAA.Controls.Add(comboBoxSortColumn_GAA);
+            panelSearchFilter_GAA.Controls.Add(labelSortPrompt_GAA);
+            panelSearchFilter_GAA.Controls.Add(buttonResetFilter_GAA);
+            panelSearchFilter_GAA.Controls.Add(buttonExecuteSearch_GAA);
+            panelSearchFilter_GAA.Controls.Add(textBoxSearchQuery_GAA);
+            panelSearchFilter_GAA.Controls.Add(labelSearchPrompt_GAA);
+            panelSearchFilter_GAA.Dock = DockStyle.Top;
+            panelSearchFilter_GAA.Location = new Point(0, 0);
+            panelSearchFilter_GAA.Name = "panelSearchFilter_GAA";
+            panelSearchFilter_GAA.Size = new Size(800, 45);
+            panelSearchFilter_GAA.TabIndex = 0;
             // 
-            // textBoxOutputStats_GAA
+            // buttonSortDesc_GAA
             // 
-            textBoxOutputStats_GAA.Dock = DockStyle.Fill;
-            textBoxOutputStats_GAA.Location = new Point(3, 23);
-            textBoxOutputStats_GAA.Multiline = true;
-            textBoxOutputStats_GAA.Name = "textBoxOutputStats_GAA";
-            textBoxOutputStats_GAA.ReadOnly = true;
-            textBoxOutputStats_GAA.Size = new Size(372, 124);
-            textBoxOutputStats_GAA.TabIndex = 0;
+            buttonSortDesc_GAA.BackColor = Color.FromArgb(222, 237, 230);
+            buttonSortDesc_GAA.FlatStyle = FlatStyle.Flat;
+            buttonSortDesc_GAA.Location = new Point(639, 4);
+            buttonSortDesc_GAA.Name = "buttonSortDesc_GAA";
+            buttonSortDesc_GAA.Size = new Size(107, 38);
+            buttonSortDesc_GAA.TabIndex = 7;
+            buttonSortDesc_GAA.Text = "▼ По убыв.";
+            toolTipHelper_GAA.SetToolTip(buttonSortDesc_GAA, "• Отсортировать таблицу по выбранному критерию от большего к меньшему (Я–А)\n");
+            buttonSortDesc_GAA.UseVisualStyleBackColor = false;
+            // 
+            // buttonSortAsc_GAA
+            // 
+            buttonSortAsc_GAA.BackColor = Color.FromArgb(222, 237, 230);
+            buttonSortAsc_GAA.FlatStyle = FlatStyle.Flat;
+            buttonSortAsc_GAA.Location = new Point(537, 3);
+            buttonSortAsc_GAA.Name = "buttonSortAsc_GAA";
+            buttonSortAsc_GAA.Size = new Size(96, 39);
+            buttonSortAsc_GAA.TabIndex = 6;
+            buttonSortAsc_GAA.Text = "▲ По возр.";
+            toolTipHelper_GAA.SetToolTip(buttonSortAsc_GAA, "Отсортировать таблицу по выбранному критерию от меньшего к большему (А–Я)");
+            buttonSortAsc_GAA.UseVisualStyleBackColor = false;
+            buttonSortAsc_GAA.Click += buttonSortAsc_GAA_Click;
+            // 
+            // comboBoxSortColumn_GAA
+            // 
+            comboBoxSortColumn_GAA.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBoxSortColumn_GAA.FormattingEnabled = true;
+            comboBoxSortColumn_GAA.Items.AddRange(new object[] { "Остаток на складе", "Цена за единицу", "Название товара" });
+            comboBoxSortColumn_GAA.Location = new Point(420, 10);
+            comboBoxSortColumn_GAA.Name = "comboBoxSortColumn_GAA";
+            comboBoxSortColumn_GAA.Size = new Size(111, 28);
+            comboBoxSortColumn_GAA.TabIndex = 5;
+            // 
+            // labelSortPrompt_GAA
+            // 
+            labelSortPrompt_GAA.AutoSize = true;
+            labelSortPrompt_GAA.Location = new Point(319, 12);
+            labelSortPrompt_GAA.Name = "labelSortPrompt_GAA";
+            labelSortPrompt_GAA.Size = new Size(95, 20);
+            labelSortPrompt_GAA.TabIndex = 4;
+            labelSortPrompt_GAA.Text = "Сортировка:";
+            // 
+            // buttonResetFilter_GAA
+            // 
+            buttonResetFilter_GAA.BackColor = Color.FromArgb(234, 236, 239);
+            buttonResetFilter_GAA.FlatStyle = FlatStyle.Flat;
+            buttonResetFilter_GAA.Location = new Point(248, 4);
+            buttonResetFilter_GAA.Name = "buttonResetFilter_GAA";
+            buttonResetFilter_GAA.Size = new Size(65, 39);
+            buttonResetFilter_GAA.TabIndex = 3;
+            buttonResetFilter_GAA.Text = "Сброс";
+            toolTipHelper_GAA.SetToolTip(buttonResetFilter_GAA, "Очистить строку поиска и вернуть полный список товаров");
+            buttonResetFilter_GAA.UseVisualStyleBackColor = false;
+            // 
+            // buttonExecuteSearch_GAA
+            // 
+            buttonExecuteSearch_GAA.BackColor = Color.FromArgb(214, 230, 242);
+            buttonExecuteSearch_GAA.FlatStyle = FlatStyle.Flat;
+            buttonExecuteSearch_GAA.Location = new Point(179, 4);
+            buttonExecuteSearch_GAA.Name = "buttonExecuteSearch_GAA";
+            buttonExecuteSearch_GAA.Size = new Size(63, 39);
+            buttonExecuteSearch_GAA.TabIndex = 2;
+            buttonExecuteSearch_GAA.Text = "Найти";
+            toolTipHelper_GAA.SetToolTip(buttonExecuteSearch_GAA, "Найти товары по введённому ключевому слову во всех столбцах таблицы");
+            buttonExecuteSearch_GAA.UseVisualStyleBackColor = false;
+            // 
+            // textBoxSearchQuery_GAA
+            // 
+            textBoxSearchQuery_GAA.Location = new Point(64, 12);
+            textBoxSearchQuery_GAA.Name = "textBoxSearchQuery_GAA";
+            textBoxSearchQuery_GAA.Size = new Size(109, 27);
+            textBoxSearchQuery_GAA.TabIndex = 1;
+            // 
+            // labelSearchPrompt_GAA
+            // 
+            labelSearchPrompt_GAA.AutoSize = true;
+            labelSearchPrompt_GAA.Location = new Point(3, 12);
+            labelSearchPrompt_GAA.Name = "labelSearchPrompt_GAA";
+            labelSearchPrompt_GAA.Size = new Size(55, 20);
+            labelSearchPrompt_GAA.TabIndex = 0;
+            labelSearchPrompt_GAA.Text = "Поиск:";
             // 
             // groupBoxChart_GAA
             // 
@@ -426,7 +406,28 @@
             pictureBoxStockChart_GAA.TabIndex = 0;
             pictureBoxStockChart_GAA.TabStop = false;
             // 
-            // FormMain_GAA
+            // groupBoxStatistics_GAA
+            // 
+            groupBoxStatistics_GAA.Controls.Add(textBoxOutputStats_GAA);
+            groupBoxStatistics_GAA.Dock = DockStyle.Top;
+            groupBoxStatistics_GAA.Location = new Point(0, 0);
+            groupBoxStatistics_GAA.Name = "groupBoxStatistics_GAA";
+            groupBoxStatistics_GAA.Size = new Size(378, 150);
+            groupBoxStatistics_GAA.TabIndex = 0;
+            groupBoxStatistics_GAA.TabStop = false;
+            groupBoxStatistics_GAA.Text = "Статистика по складу";
+            // 
+            // textBoxOutputStats_GAA
+            // 
+            textBoxOutputStats_GAA.Dock = DockStyle.Fill;
+            textBoxOutputStats_GAA.Location = new Point(3, 23);
+            textBoxOutputStats_GAA.Multiline = true;
+            textBoxOutputStats_GAA.Name = "textBoxOutputStats_GAA";
+            textBoxOutputStats_GAA.ReadOnly = true;
+            textBoxOutputStats_GAA.Size = new Size(372, 124);
+            textBoxOutputStats_GAA.TabIndex = 0;
+            // 
+            // FormMain
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -436,7 +437,7 @@
             Controls.Add(menuStripMain_GAA);
             Icon = (Icon)resources.GetObject("$this.Icon");
             MainMenuStrip = menuStripMain_GAA;
-            Name = "FormMain_GAA";
+            Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Оптовая база | Гаитова А. А.";
             menuStripMain_GAA.ResumeLayout(false);
@@ -447,13 +448,13 @@
             splitContainerWorkspace_GAA.Panel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)splitContainerWorkspace_GAA).EndInit();
             splitContainerWorkspace_GAA.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dataGridViewWholesale_GAA).EndInit();
             panelSearchFilter_GAA.ResumeLayout(false);
             panelSearchFilter_GAA.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dataGridViewWholesale_GAA).EndInit();
-            groupBoxStatistics_GAA.ResumeLayout(false);
-            groupBoxStatistics_GAA.PerformLayout();
             groupBoxChart_GAA.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)pictureBoxStockChart_GAA).EndInit();
+            groupBoxStatistics_GAA.ResumeLayout(false);
+            groupBoxStatistics_GAA.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
