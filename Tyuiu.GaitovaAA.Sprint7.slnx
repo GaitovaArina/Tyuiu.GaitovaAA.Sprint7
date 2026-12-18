@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Project.V5/">
+    <Project Path="Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib/Tyuiu.GaitovaAA.Sprint7.Project.V5.Lib.csproj" />
+    <Project Path="Tyuiu.GaitovaAA.Sprint7.Project.V5.Test/Tyuiu.GaitovaAA.Sprint7.Project.V5.Test.csproj" />
+    <Project Path="Tyuiu.GaitovaAA.Sprint7.Task0.V5/Tyuiu.GaitovaAA.Sprint7.Project.V5.csproj" />
+  </Folder>
+</Solution>
